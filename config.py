@@ -19,17 +19,17 @@ from logging.handlers import RotatingFileHandler
 #rohit_1888 on Tg
 
 #Bot token @Botfather
-TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8332032232:AAH_VSu1ofYsC2leIazZd2Q44-t1-lNMGYs")
 #Your API ID from my.telegram.org
-APP_ID = int(os.environ.get("APP_ID", ""))
+APP_ID = int(os.environ.get("APP_ID", "36464925"))
 #Your API Hash from my.telegram.org
-API_HASH = os.environ.get("API_HASH", "")
+API_HASH = os.environ.get("API_HASH", "942f6440a3ab83321135d7c1927aba0a")
 #Your db channel Id
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002392037274"))
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1003493181461"))
 # NAMA OWNER
 OWNER = os.environ.get("OWNER", "@VKing7038")
 #OWNER ID
-OWNER_ID = int(os.environ.get("OWNER_ID", "5654093580"))
+OWNER_ID = int(os.environ.get("OWNER_ID", "8422190094"))
 #Port
 PORT = os.environ.get("PORT", "8030")
 #Database
@@ -44,11 +44,11 @@ AUTO_POST_CHANNEL = -1002585505810   # yaha apne channel ka id dalo
 DEFAULT_THUMBNAIL = "https://telegra.ph/file/ec17880d61180d3312d6a.jpg"
 
 #force sub channel id, if you want enable force sub
-FORCE_SUB_CHANNEL1 = int(os.environ.get("FORCE_SUB_CHANNEL1", "-1002160196977"))
+FORCE_SUB_CHANNEL1 = int(os.environ.get("FORCE_SUB_CHANNEL1", "0"))
 #put 0 to disable
-FORCE_SUB_CHANNEL2 = int(os.environ.get("FORCE_SUB_CHANNEL2", "-1002394633791"))#put 0 to disable
+FORCE_SUB_CHANNEL2 = int(os.environ.get("FORCE_SUB_CHANNEL2", "0"))#put 0 to disable
 FORCE_SUB_CHANNEL3 = int(os.environ.get("FORCE_SUB_CHANNEL3", "0"))#put 0 to disable
-FORCE_SUB_CHANNEL4 = int(os.environ.get("FORCE_SUB_CHANNEL4", "-1002840913591"))#put 0 to disable
+FORCE_SUB_CHANNEL4 = int(os.environ.get("FORCE_SUB_CHANNEL4", "0"))#put 0 to disable
 
 TG_BOT_WORKERS = int(os.environ.get("TG_BOT_WORKERS", "50"))
 
